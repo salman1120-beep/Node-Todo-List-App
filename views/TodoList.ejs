@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List</title>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js" integrity="sha256-OaVG6prZf4v69dPg6PhVattBXkcOWQB62pdZ3ORyrao=" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="/assets/styles.css" type="text/css">
+    <script src="/assets/todo-list.js"></script>
+</head>
+<body>
+    <div>
+        <form action="">
+            <input type="text" name="item" placeholder="Add new todo">
+            <button type="submit">Add</button>
+        </form>
+        <ul>
+            <% for (var i = 0; i < todos.length; i++){%>
+                <li><%= todos[i].item %></li>
+            <% } %>
+        </ul>
+    </div>
+</body>
+</html>
